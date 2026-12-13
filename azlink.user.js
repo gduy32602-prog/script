@@ -1,3 +1,6 @@
+// C:\Users\RDP\.gemini\antigravity\scratch\2ktraffic-bypass\azlink-loader.user.js
+// JavaScript (Userscript Loader) / azlink-loader.user.js / Tampermonkey & Violentmonkey / azlink.io
+
 // ==UserScript==
 // @name         Azlink / Xseo Shortlink Auto-Bypass (Full Build)
 // @namespace    https://azlink.io/
@@ -16,4 +19,6 @@
 // @run-at       document-start
 // @noframes
 // @require      https://cdn.jsdelivr.net/gh/gduy32602-prog/script@main/azlink.txt
+// @updateURL    https://cdn.jsdelivr.net/gh/gduy32602-prog/script@main/azlink.user.js
+// @downloadURL  https://cdn.jsdelivr.net/gh/gduy32602-prog/script@main/azlink.user.js
 // ==/UserScript==
